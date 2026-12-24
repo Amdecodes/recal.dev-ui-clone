@@ -14,7 +14,7 @@ A frontend recreation of [Recal.dev](https://recal.dev/) built for learning and 
 
 ```bash
 git clone https://github.com/Amdecodes/recal.dev-ui-clone.git
-cd recal-clone
+cd recal.dev-ui-clone
 pnpm install
 pnpm dev
 ```
