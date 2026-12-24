@@ -5,7 +5,7 @@ import EthiTele from "../../assets/brands/Ethio Telecom Logo.svg";
 
 export default function Brands() {
   return (
-    <div className="mx-auto mt-3.5 flex max-w-4xl flex-wrap items-center justify-center gap-16">
+    <div className="mx-auto my-8 flex max-w-4xl flex-wrap items-center justify-center gap-16">
       <img
         src={Awash}
         alt="Awash Bank logo"
